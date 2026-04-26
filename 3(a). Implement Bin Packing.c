@@ -51,3 +51,4 @@ int main() {
 
 
 Result: Thus, the program is executed successfully, and all items are placed using the First Fit Bin Packing Algorithm, leaving the remaining capacities as shown above.
+
